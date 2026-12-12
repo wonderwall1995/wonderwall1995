@@ -1,4 +1,4 @@
-[![이력서](https://img.shields.io/badge/이력서-333333?style=flat-square)](https://resume-hwk.ltwayne0.workers.dev/main) ![블로그](https://img.shields.io/badge/블로그-eeeeee?style=flat-square) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/hwk5070252b6/)
+[![이력서](https://img.shields.io/badge/이력서-333333?style=flat-square)](https://resume-hwk.ltwayne0.workers.dev/main) [![블로그](https://img.shields.io/badge/블로그-eeeeee?style=flat-square)](https://wonderwall1995.github.io/blog/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/hwk5070252b6/)
 
 QA를 하고 있습니다.<br>
 ltwayne0@gmail.com
